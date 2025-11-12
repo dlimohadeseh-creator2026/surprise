@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fa">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>سورپرایز!</title>
+<style>
+  html,body{height:100%;margin:0;font-family:Tajawal,system-ui,Arial}
+  body{display:flex;align-items:center;justify-content:center;background:#000;color:#fff;overflow:hidden}
+  #splash,#main{position:absolute;top:0;left:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;transition:opacity 0.5s ease}
+  #splash{background:#000;z-index:2}
+  #main{background:linear-gradient(180deg,#071021,#0b1220);color:#fff;opacity:0;pointer-events:none;z-index:1;text-align:center;padding:20px;box-sizing:border-box}
+  button{background:#ffcc00;border:none;padding:14px 22px;border-radius:10px;font-weight:700;cursor:pointer}
+  button:active{transform:translateY(1px)}
+  #art{width:100%;max-width:720px;height:320px;background:#111;border-radius:10px;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;margin-top:20px}
+  #art img{max-width:100%;max-height:100%;}
+</style>
+</head>
+<body>
+
+<!-- Splash Screen -->
+<div id="splash">
+  <h1>سوپرایز محدثه خانوم گل گلاب🎉</h1>
+  <button id="startBtn">اینو فشار بده</button>
+</div>
+
+<!-- Main Content -->
+<div id="main">
+  <h1>این الان تویی</h1>
+  <div id="art">
+    <img src='https://i.postimg.cc/BXFRqKkq/40591-195.jpg' border='0' alt='روژو'>
+<script>
+const splash = document.getElementById('splash');
+const startBtn = document.getElementById('startBtn');
+const main = document.getElementById('main');
+const audio = document.getElementById('audio');
+const revealBtn = document.getElementById('reveal');
+
+startBtn.addEventListener('click', ()=>{
+  // افکت ناپدید شدن Splash
+  splash.style.opacity = 0;
+  splash.style.pointerEvents = 'none';
+  // نمایش Main
+  main.style.opacity = 1;
+  main.style.pointerEvents = 'auto';
+});
+</script>
+
+</body>
+</html>
